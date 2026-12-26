@@ -1,0 +1,7 @@
+name: AncientFlyGuard
+version: 1.0.0
+main: ru.ancientcraft.flyguard.FlyGuardPlugin
+api-version: '1.21'
+permissions:
+  flyguard.bypass:
+    default: op
